@@ -1,9 +1,9 @@
 IDE's installation:
 
-Atom
+* [ATOM](https://github.com/sergidl/Markdown/wiki/ATOM)
 
-Eclipse
- 
-PyCharm
+* [Eclipse](https://github.com/sergidl/Markdown/wiki/Eclipse)
 
-Sublime text
+* [PyCharm](https://github.com/sergidl/Markdown/wiki/PyCharm)
+
+* [Sublime text](https://github.com/sergidl/Markdown/wiki/Sublime-text)
