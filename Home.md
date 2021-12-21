@@ -1,10 +1,10 @@
 IDE's installation:
 
-Sublim text
-
 Atom
 
-Eclipsi
+Sublime text
+
+Eclipse
  
 PyCharm
 
