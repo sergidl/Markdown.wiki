@@ -2,7 +2,7 @@
 
 ## Install IDE
 
-`sudo apt install openjdk-11-jre'headless`
+`sudo apt install openjdk-11-jre-headless`
 
 `sudo snap install --classic eclipse`
 
