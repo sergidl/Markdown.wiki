@@ -6,6 +6,8 @@
 
 `sudo apt install openjdk-11-jre-headless`
 
+`sudo apt install openjdk-11-jdk-headless`
+
 ## Verify
 
 ![verify](https://raw.githubusercontent.com/sergidl/Markdown/main/img/ATOM/2021-12-21%2018_02_24-xubuntu_20.10_limpia_(Instant%C3%A1nea_1)_%5BCorriendo%5D_-.png)
@@ -20,4 +22,4 @@
 
 ![Run Java](https://raw.githubusercontent.com/sergidl/Markdown/main/img/ATOM/2021-12-21%2018_12_36-xubuntu_20.10_limpia_(Instant%C3%A1nea_1)_%5BCorriendo%5D_-.png)
 
-![Run Python](https://raw.githubusercontent.com/sergidl/Markdown/main/img/ATOM/2021-12-21%2018_13_40-xubuntu_20.10_limpia_(Instant%C3%A1nea_1)_%5BCorriendo%5D_-.png)
+![Run Python](https://github.com/sergidl/Markdown/blob/main/img/ATOM/2022-01-17%2017_50_55-xubuntu_20.10_limpia_(Instant%C3%A1nea_1)_%5BCorriendo%5D_-.png)
